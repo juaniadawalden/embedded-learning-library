@@ -1,0 +1,10 @@
+{
+  "name": "embedded-learning-library-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "start": "npm --prefix apps/web run start",
+    "install:web": "npm --prefix apps/web install"
+  }
+}

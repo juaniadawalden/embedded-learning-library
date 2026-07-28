@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "grant-writing",
+    "title": "Grant Writing Essentials",
+    "author": "M. Alvarez",
+    "category": "Funding & Development",
+    "cover": "#2F3E75",
+    "description": "A practical walkthrough of building a fundable proposal, from the first outline to the final budget narrative.",
+    "chapters": [
+      { "slug": "chapter-1", "title": "Framing the Problem" },
+      { "slug": "chapter-2", "title": "Building the Budget Narrative" }
+    ]
+  },
+  {
+    "slug": "research-security",
+    "title": "Research Security Fundamentals",
+    "author": "D. Okoro",
+    "category": "Compliance",
+    "cover": "#7A3B2E",
+    "description": "What every investigator needs to know about protecting research data, disclosures, and international collaboration.",
+    "chapters": [
+      { "slug": "chapter-1", "title": "Why Research Security Matters" }
+    ]
+  },
+  {
+    "slug": "proposal-development",
+    "title": "Proposal Development in Practice",
+    "author": "S. Kim",
+    "category": "Funding & Development",
+    "cover": "#3F6B5E",
+    "description": "From concept paper to submission: a field guide for research development professionals.",
+    "chapters": [
+      { "slug": "chapter-1", "title": "Concept to Concept Paper" }
+    ]
+  },
+  {
+    "slug": "compliance-fundamentals",
+    "title": "Compliance Fundamentals",
+    "author": "R. Danvers",
+    "category": "Compliance",
+    "cover": "#8A6E1F",
+    "description": "The baseline every institution should know about regulatory compliance in sponsored research.",
+    "chapters": [
+      { "slug": "chapter-1", "title": "The Compliance Landscape" }
+    ]
+  },
+  {
+    "slug": "ai-for-researchers",
+    "title": "AI for Researchers",
+    "author": "T. Nakamura",
+    "category": "Emerging Topics",
+    "cover": "#4A4A6A",
+    "description": "A grounded introduction to using AI tools responsibly across the research lifecycle.",
+    "chapters": [
+      { "slug": "chapter-1", "title": "Where AI Actually Helps" }
+    ]
+  }
+]

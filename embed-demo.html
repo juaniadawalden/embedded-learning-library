@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Acme University — Training Portal (embed demo)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; color: #1c1b19; }
+    header { border-bottom: 1px solid #e4e1d8; padding-bottom: 16px; margin-bottom: 32px; }
+    p.note { color: #6b6a63; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Acme University — Training Portal</h1>
+    <p class="note">This page simulates a client's own site. The library below is entirely embedded — everything inside the frame is served by Embedded Learning Library.</p>
+  </header>
+
+  <!-- This is the entire integration a client needs to add: -->
+  <div id="ell-library" data-client="acme" data-height="820px"></div>
+  <script src="http://localhost:3000/embed.js"></script>
+</body>
+</html>

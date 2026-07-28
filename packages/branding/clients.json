@@ -1,0 +1,24 @@
+{
+  "acme": {
+    "name": "Acme University",
+    "logo": "/logos/acme.svg",
+    "primaryColor": "#2F3E75",
+    "primaryColorQuiet": "#EEF0F8",
+    "backgroundColor": "#FAFAF7",
+    "inkColor": "#1C1B19",
+    "ruleColor": "#E4E1D8",
+    "fontDisplay": "\"Source Serif 4\", Georgia, serif",
+    "fontSans": "\"Inter\", system-ui, sans-serif"
+  },
+  "northfield": {
+    "name": "Northfield Institute",
+    "logo": "/logos/northfield.svg",
+    "primaryColor": "#7A3B2E",
+    "primaryColorQuiet": "#F5E9E5",
+    "backgroundColor": "#F7F4EF",
+    "inkColor": "#241F1C",
+    "ruleColor": "#E7DED3",
+    "fontDisplay": "\"Lora\", Georgia, serif",
+    "fontSans": "\"Inter\", system-ui, sans-serif"
+  }
+}
